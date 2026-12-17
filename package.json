@@ -1,0 +1,27 @@
+{
+  "name": "l8-nodebase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа № 8. Основы Node.js",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "nodemon index.js development",
+    "build": "node index.js production",
+    "deploy": "node index.js domain",
+    "os": "node os/index.js",
+    "fs": "node fs-demo.js",
+    "hash": "node hash.js",
+    "users": "node use.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

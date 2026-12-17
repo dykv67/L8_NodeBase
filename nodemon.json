@@ -1,0 +1,5 @@
+{
+  "watch": ["index.js", "use.js", "hash.js", "fs-demo.js", "config.js", "os", "modules", ".env", ".env.development"],
+  "ext": "js,env,development",
+  "ignore": ["node_modules/**", "users/**"]
+}
